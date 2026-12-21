@@ -1,4 +1,6 @@
-﻿namespace c_advanced_session01
+﻿using System.ComponentModel;
+
+namespace c_advanced_session01
 {
     internal class Program
     {
@@ -66,6 +68,19 @@
             //Q19: How can you inherit from a generic class?
             //specify the type argument in the base class => "class TextContainer : Container<string>"
 
+            #endregion
+
+            #region question20
+            //Q20: Complete Exercise - Create a generic Cache<TKey,
+            //TValue > with Add, Get, Remove, Contains, and expiration support.
+
+            Cache<string, string> cache = new Cache<string, string>();
+            cache.Add("message", "Hello", TimeSpan.FromMinutes(1));
+
+            if (cache.Get("message", out string value))
+            {
+                Console.WriteLine(value);
+            }
             #endregion
         }
     }
