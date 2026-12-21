@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region question1
+            //Q1: What is a generic class? Why use generics?
+            //- A generic class is a class that works with a determined type when the class is created
+            //-Generics let us reuse code with different types.
+            #endregion
         }
     }
 }
