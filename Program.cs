@@ -9,6 +9,10 @@
             //- A generic class is a class that works with a determined type when the class is created
             //-Generics let us reuse code with different types.
             #endregion
+
+            #region question
+ 
+            #endregion
         }
     }
 }
