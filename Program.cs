@@ -10,8 +10,12 @@
             //-Generics let us reuse code with different types.
             #endregion
 
-            #region question
- 
+            #region question4
+            //Q4: What is a generic method? Write Swap<T> method.
+            int first = 5;
+            int second = 10;
+            GenMethods.Swap(ref first, ref second);
+            Console.WriteLine($"First:{first} , Second:{second}");
             #endregion
         }
     }
