@@ -36,6 +36,25 @@
             Console.WriteLine(names.Get(0));
             Console.WriteLine(names.Get(5));
             #endregion
+
+            #region question15
+            //Q15: What is covariance? Explain the 'out' keyword.
+            //It allows a value of a more specific type to be used where a more general type is expected
+            //it uses"out" => output values
+            #endregion
+
+            #region question16
+            //Q16: What is contravariance? Explain the 'in' keyword.
+            //It allows a more general type to be used where a more specific type is expected
+            // "in"=> input values
+            #endregion
+
+            #region question17
+            //Q17: What is the difference between covariance and contravariance ?
+            //Covariance is for output; contravariance is for input.
+
+
+            #endregion
         }
     }
 }
