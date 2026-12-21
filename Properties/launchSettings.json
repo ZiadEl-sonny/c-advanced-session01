@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "c-advanced-session01": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
