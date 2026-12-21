@@ -26,7 +26,16 @@
 
             #endregion
 
+            #region qustion13
+            //Q13: What does the 'default' keyword do in generics?
+            //it gives the default value for T: for example, 0 for int and null for a reference type
 
+            //test SafeList<T>
+            SafeList<string> names = new SafeList<string>();
+            names.Add("Ziad");
+            Console.WriteLine(names.Get(0));
+            Console.WriteLine(names.Get(5));
+            #endregion
         }
     }
 }
