@@ -55,6 +55,18 @@
 
 
             #endregion
+
+            #region question18
+            //Q18: How do static members work in generic types?
+            //Each constructed generic type has its own static members.
+            //"Store<int> and Store<string> " => each have a separate static value
+            #endregion
+
+            #region question19
+            //Q19: How can you inherit from a generic class?
+            //specify the type argument in the base class => "class TextContainer : Container<string>"
+
+            #endregion
         }
     }
 }
